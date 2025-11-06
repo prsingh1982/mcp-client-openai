@@ -1,0 +1,420 @@
+2025-11-05 23:13:15,533 - __main__ - INFO - Initialized MCPClient with OpenAI as the LLM provider
+2025-11-05 23:18:08,493 - __main__ - INFO - Initialized MCPClient with OpenAI as the LLM provider
+2025-11-05 23:28:14,231 - __main__ - INFO - Initialized MCPClient with OpenAI as the LLM provider
+2025-11-05 23:28:53,616 - __main__ - INFO - Connected to MCP Servber. Available tools: ['readQuery', 'writeQuery']
+2025-11-05 23:29:13,332 - __main__ - INFO - Sending query to deepseek/deepseek-r1-0528:free...
+2025-11-05 23:29:21,931 - __main__ - ERROR - Error in chat loop
+Traceback (most recent call last):
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 235, in chat_loop
+    response, previous_messages = await self.process_query(query, previous_messages=previous_messages)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 167, in process_query
+    response_message = response.choices[0].message
+                       ^^^^^^^^^^^^^^^^
+AttributeError: 'coroutine' object has no attribute 'choices'
+2025-11-05 23:30:51,544 - __main__ - INFO - Sending query to deepseek/deepseek-r1-0528:free...
+2025-11-05 23:30:51,548 - __main__ - ERROR - Error in chat loop
+Traceback (most recent call last):
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 235, in chat_loop
+    response, previous_messages = await self.process_query(query, previous_messages=previous_messages)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 167, in process_query
+    response_message = response.choices[0].message
+                       ^^^^^^^^^^^^^^^^
+AttributeError: 'coroutine' object has no attribute 'choices'
+2025-11-05 23:33:01,272 - __main__ - INFO - Initialized MCPClient with OpenAI as the LLM provider
+2025-11-05 23:33:14,933 - __main__ - INFO - Connected to MCP Servber. Available tools: ['readQuery', 'writeQuery']
+2025-11-05 23:35:13,707 - __main__ - INFO - Sending query to deepseek/deepseek-r1-0528:free...
+2025-11-05 23:50:39,405 - __main__ - INFO - Initialized MCPClient with OpenAI as the LLM provider
+2025-11-05 23:51:09,176 - __main__ - INFO - Connected to MCP Servber. Available tools: ['readQuery', 'writeQuery']
+2025-11-05 23:53:41,837 - __main__ - INFO - Sending query to deepseek/deepseek-r1-0528:free...
+2025-11-05 23:53:57,366 - __main__ - ERROR - Error in chat loop
+Traceback (most recent call last):
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 238, in chat_loop
+    response, previous_messages = await self.process_query(query, previous_messages=previous_messages)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 168, in process_query
+    if response.choices and response.choices[0].message is not None:
+       ^^^^^^^^^^^^^^^^
+AttributeError: 'coroutine' object has no attribute 'choices'
+2025-11-05 23:57:45,841 - __main__ - INFO - Initialized MCPClient with OpenAI as the LLM provider
+2025-11-05 23:58:02,118 - __main__ - INFO - Connected to MCP Servber. Available tools: ['readQuery', 'writeQuery']
+2025-11-05 23:59:07,597 - __main__ - INFO - Sending query to deepseek/deepseek-r1-0528:free...
+2025-11-05 23:59:25,598 - __main__ - ERROR - Error in chat loop
+Traceback (most recent call last):
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 241, in chat_loop
+    response, previous_messages = await self.process_query(query, previous_messages=previous_messages)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 168, in process_query
+    if response.choices is not None and response.choices[0].message is not None:
+       ^^^^^^^^^^^^^^^^
+AttributeError: 'coroutine' object has no attribute 'choices'
+2025-11-06 00:00:45,819 - __main__ - INFO - Initialized MCPClient with OpenAI as the LLM provider
+2025-11-06 00:00:49,551 - __main__ - INFO - Connected to MCP Servber. Available tools: ['readQuery', 'writeQuery']
+2025-11-06 00:00:54,811 - __main__ - INFO - Sending query to deepseek/deepseek-r1-0528:free...
+2025-11-06 00:00:55,944 - __main__ - ERROR - Error in chat loop
+Traceback (most recent call last):
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 241, in chat_loop
+    response, previous_messages = await self.process_query(query, previous_messages=previous_messages)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 168, in process_query
+    if response.choices is not None and response.choices[0].message is not None:
+       ^^^^^^^^^^^^^^^^
+AttributeError: 'coroutine' object has no attribute 'choices'
+2025-11-06 00:01:02,537 - __main__ - INFO - Sending query to deepseek/deepseek-r1-0528:free...
+2025-11-06 00:01:02,603 - __main__ - ERROR - Error in chat loop
+Traceback (most recent call last):
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 241, in chat_loop
+    response, previous_messages = await self.process_query(query, previous_messages=previous_messages)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 168, in process_query
+    if response.choices is not None and response.choices[0].message is not None:
+       ^^^^^^^^^^^^^^^^
+AttributeError: 'coroutine' object has no attribute 'choices'
+2025-11-06 00:01:16,248 - __main__ - INFO - Sending query to deepseek/deepseek-r1-0528:free...
+2025-11-06 00:01:16,251 - __main__ - ERROR - Error in chat loop
+Traceback (most recent call last):
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 241, in chat_loop
+    response, previous_messages = await self.process_query(query, previous_messages=previous_messages)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 168, in process_query
+    if response.choices is not None and response.choices[0].message is not None:
+       ^^^^^^^^^^^^^^^^
+AttributeError: 'coroutine' object has no attribute 'choices'
+2025-11-06 00:01:22,221 - __main__ - INFO - Sending query to deepseek/deepseek-r1-0528:free...
+2025-11-06 00:01:22,239 - __main__ - ERROR - Error in chat loop
+Traceback (most recent call last):
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 241, in chat_loop
+    response, previous_messages = await self.process_query(query, previous_messages=previous_messages)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 168, in process_query
+    if response.choices is not None and response.choices[0].message is not None:
+       ^^^^^^^^^^^^^^^^
+AttributeError: 'coroutine' object has no attribute 'choices'
+2025-11-06 00:01:23,865 - __main__ - INFO - Sending query to deepseek/deepseek-r1-0528:free...
+2025-11-06 00:01:24,033 - __main__ - ERROR - Error in chat loop
+Traceback (most recent call last):
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 241, in chat_loop
+    response, previous_messages = await self.process_query(query, previous_messages=previous_messages)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 168, in process_query
+    if response.choices is not None and response.choices[0].message is not None:
+       ^^^^^^^^^^^^^^^^
+AttributeError: 'coroutine' object has no attribute 'choices'
+2025-11-06 00:01:26,348 - __main__ - INFO - Sending query to deepseek/deepseek-r1-0528:free...
+2025-11-06 00:01:26,348 - __main__ - ERROR - Error in chat loop
+Traceback (most recent call last):
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 241, in chat_loop
+    response, previous_messages = await self.process_query(query, previous_messages=previous_messages)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 168, in process_query
+    if response.choices is not None and response.choices[0].message is not None:
+       ^^^^^^^^^^^^^^^^
+AttributeError: 'coroutine' object has no attribute 'choices'
+2025-11-06 00:01:30,310 - __main__ - INFO - Sending query to deepseek/deepseek-r1-0528:free...
+2025-11-06 00:01:30,312 - __main__ - ERROR - Error in chat loop
+Traceback (most recent call last):
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 241, in chat_loop
+    response, previous_messages = await self.process_query(query, previous_messages=previous_messages)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 168, in process_query
+    if response.choices is not None and response.choices[0].message is not None:
+       ^^^^^^^^^^^^^^^^
+AttributeError: 'coroutine' object has no attribute 'choices'
+2025-11-06 00:01:32,456 - __main__ - ERROR - Error in chat loop
+Traceback (most recent call last):
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 231, in chat_loop
+    query = input("\nQuery: ").strip()
+            ^^^^^^^^^^^^^^^^^^
+EOFError
+2025-11-06 00:05:45,672 - __main__ - INFO - Initialized MCPClient with OpenAI as the LLM provider
+2025-11-06 00:05:50,366 - __main__ - INFO - Connected to MCP Servber. Available tools: ['readQuery', 'writeQuery']
+2025-11-06 00:06:14,561 - __main__ - INFO - Sending query to minimax/minimax-m2:free...
+2025-11-06 00:06:15,705 - __main__ - ERROR - Error in chat loop
+Traceback (most recent call last):
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 241, in chat_loop
+    response, previous_messages = await self.process_query(query, previous_messages=previous_messages)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 168, in process_query
+    if response.choices is not None and response.choices[0].message is not None:
+       ^^^^^^^^^^^^^^^^
+AttributeError: 'coroutine' object has no attribute 'choices'
+2025-11-06 00:06:45,612 - __main__ - ERROR - Error in chat loop
+Traceback (most recent call last):
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 231, in chat_loop
+    query = input("\nQuery: ").strip()
+            ^^^^^^^^^^^^^^^^^^
+EOFError
+2025-11-06 00:09:30,912 - __main__ - INFO - Initialized MCPClient with OpenAI as the LLM provider
+2025-11-06 00:09:34,912 - __main__ - INFO - Connected to MCP Servber. Available tools: ['readQuery', 'writeQuery']
+2025-11-06 00:09:39,477 - __main__ - INFO - Sending query to meta-llama/llama-3.3-70b-instruct:free...
+2025-11-06 00:09:40,886 - __main__ - ERROR - Error in chat loop
+Traceback (most recent call last):
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 241, in chat_loop
+    response, previous_messages = await self.process_query(query, previous_messages=previous_messages)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 168, in process_query
+    if response.choices is not None and response.choices[0].message is not None:
+       ^^^^^^^^^^^^^^^^
+AttributeError: 'coroutine' object has no attribute 'choices'
+2025-11-06 00:10:02,250 - __main__ - ERROR - Error in chat loop
+Traceback (most recent call last):
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 231, in chat_loop
+    query = input("\nQuery: ").strip()
+            ^^^^^^^^^^^^^^^^^^
+EOFError
+2025-11-06 00:13:20,100 - __main__ - INFO - Initialized MCPClient with OpenAI as the LLM provider
+2025-11-06 00:13:25,823 - __main__ - INFO - Connected to MCP Servber. Available tools: ['readQuery', 'writeQuery']
+2025-11-06 00:13:28,024 - __main__ - INFO - Sending query to meta-llama/llama-3.3-70b-instruct:free...
+2025-11-06 00:13:36,386 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-06 00:13:53,133 - __main__ - INFO - Sending query to meta-llama/llama-3.3-70b-instruct:free...
+2025-11-06 00:14:00,634 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-06 00:14:40,717 - __main__ - INFO - Sending query to meta-llama/llama-3.3-70b-instruct:free...
+2025-11-06 00:14:43,148 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-06 00:15:43,958 - __main__ - INFO - Sending query to meta-llama/llama-3.3-70b-instruct:free...
+2025-11-06 00:15:51,380 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-06 00:15:53,397 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-06 00:16:02,316 - __main__ - ERROR - Error in chat loop
+Traceback (most recent call last):
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 241, in chat_loop
+    response, previous_messages = await self.process_query(query, previous_messages=previous_messages)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 215, in process_query
+    "content": next_response.choice[0].message.content
+               ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\.venv\Lib\site-packages\pydantic\main.py", line 1026, in __getattr__
+    raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
+AttributeError: 'ChatCompletion' object has no attribute 'choice'
+2025-11-06 11:51:26,704 - __main__ - INFO - Initialized MCPClient with OpenAI as the LLM provider
+2025-11-06 11:53:20,216 - __main__ - INFO - Initialized MCPClient with OpenAI as the LLM provider
+2025-11-06 11:54:15,739 - __main__ - INFO - Connected to MCP Servber. Available tools: ['readQuery', 'writeQuery']
+2025-11-06 11:55:24,289 - __main__ - INFO - Sending query to meta-llama/llama-3.3-70b-instruct:free...
+2025-11-06 11:55:50,577 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-06 11:57:54,518 - __main__ - INFO - Sending query to meta-llama/llama-3.3-70b-instruct:free...
+2025-11-06 11:58:11,042 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-06 12:00:49,048 - __main__ - INFO - Sending query to meta-llama/llama-3.3-70b-instruct:free...
+2025-11-06 12:01:03,935 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-06 12:06:23,834 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-06 12:07:09,946 - __main__ - ERROR - Error in chat loop
+Traceback (most recent call last):
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 241, in chat_loop
+    response, previous_messages = await self.process_query(query, previous_messages=previous_messages)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 215, in process_query
+    "content": next_response.choice[0].message.content
+               ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\prsin\MCPTest\mcp-client-openai\.venv\Lib\site-packages\pydantic\main.py", line 1026, in __getattr__
+    raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
+AttributeError: 'ChatCompletion' object has no attribute 'choice'
+2025-11-06 12:09:29,877 - __main__ - INFO - Sending query to meta-llama/llama-3.3-70b-instruct:free...
+2025-11-06 12:09:46,777 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-06 12:12:11,110 - __main__ - INFO - Initialized MCPClient with OpenAI as the LLM provider
+2025-11-06 12:13:04,807 - __main__ - INFO - Connected to MCP Servber. Available tools: ['readQuery', 'writeQuery']
+2025-11-06 12:14:40,408 - __main__ - INFO - Sending query to meta-llama/llama-3.3-70b-instruct:free...
+2025-11-06 12:15:01,015 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-06 12:16:55,910 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-06 12:17:12,444 - __main__ - ERROR - Error in chat loop
+Traceback (most recent call last):
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 241, in chat_loop
+    response, previous_messages = await self.process_query(query, previous_messages=previous_messages)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 215, in process_query
+    "content": next_response.choice[0].message.content
+               ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\prsin\MCPTest\mcp-client-openai\.venv\Lib\site-packages\pydantic\main.py", line 1026, in __getattr__
+    raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
+AttributeError: 'ChatCompletion' object has no attribute 'choice'
+2025-11-06 12:20:27,264 - __main__ - INFO - Sending query to meta-llama/llama-3.3-70b-instruct:free...
+2025-11-06 12:20:42,275 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-06 12:21:49,148 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-06 12:22:41,483 - __main__ - ERROR - Error in chat loop
+Traceback (most recent call last):
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 241, in chat_loop
+    response, previous_messages = await self.process_query(query, previous_messages=previous_messages)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 215, in process_query
+    "content": next_response.choice[0].message.content
+               ^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\prsin\MCPTest\mcp-client-openai\.venv\Lib\site-packages\pydantic\main.py", line 1026, in __getattr__
+    raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
+AttributeError: 'ChatCompletion' object has no attribute 'choice'
+2025-11-06 12:24:37,572 - __main__ - INFO - Initialized MCPClient with OpenAI as the LLM provider
+2025-11-06 12:24:52,959 - __main__ - INFO - Connected to MCP Servber. Available tools: ['readQuery', 'writeQuery']
+2025-11-06 12:25:27,201 - __main__ - INFO - Sending query to meta-llama/llama-3.3-70b-instruct:free...
+2025-11-06 12:25:34,396 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-06 12:25:41,250 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-06 12:27:02,392 - __main__ - INFO - Sending query to meta-llama/llama-3.3-70b-instruct:free...
+2025-11-06 12:27:07,288 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-06 12:27:15,371 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-06 12:28:26,942 - __main__ - INFO - Sending query to meta-llama/llama-3.3-70b-instruct:free...
+2025-11-06 12:28:31,648 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-06 12:28:38,877 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-06 12:29:48,720 - __main__ - INFO - Sending query to meta-llama/llama-3.3-70b-instruct:free...
+2025-11-06 12:29:53,187 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-06 12:29:55,018 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-06 12:31:56,912 - __main__ - INFO - Sending query to meta-llama/llama-3.3-70b-instruct:free...
+2025-11-06 12:32:02,090 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-06 12:32:06,860 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-06 12:43:39,125 - __main__ - INFO - Initialized MCPClient with OpenAI as the LLM provider
+2025-11-06 12:43:54,130 - __main__ - INFO - Connected to MCP Servber. Available tools: ['readQuery', 'writeQuery']
+2025-11-06 12:44:35,648 - __main__ - INFO - Sending query to meta-llama/llama-3.3-70b-instruct:free...
+2025-11-06 12:44:42,500 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-06 12:44:44,197 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-06 12:46:30,538 - __main__ - INFO - Sending query to meta-llama/llama-3.3-70b-instruct:free...
+2025-11-06 12:46:34,999 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-06 12:46:37,232 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-06 12:47:36,326 - __main__ - INFO - Sending query to meta-llama/llama-3.3-70b-instruct:free...
+2025-11-06 12:47:41,483 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-06 12:47:44,950 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-06 12:49:01,891 - __main__ - INFO - Sending query to meta-llama/llama-3.3-70b-instruct:free...
+2025-11-06 12:49:04,258 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-06 12:49:08,206 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-06 12:49:36,721 - __main__ - INFO - Sending query to meta-llama/llama-3.3-70b-instruct:free...
+2025-11-06 12:49:39,780 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-06 12:49:43,670 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-06 12:51:07,998 - __main__ - INFO - Initialized MCPClient with OpenAI as the LLM provider
+2025-11-06 12:51:10,286 - __main__ - INFO - Connected to MCP Servber. Available tools: ['readQuery', 'writeQuery']
+2025-11-06 12:51:10,293 - __main__ - INFO - Sending query to meta-llama/llama-3.3-70b-instruct:free...
+2025-11-06 12:51:15,191 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-06 12:51:41,319 - __main__ - INFO - Sending query to meta-llama/llama-3.3-70b-instruct:free...
+2025-11-06 12:51:46,841 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-11-06 12:51:46,843 - __main__ - ERROR - Error in chat loop
+Traceback (most recent call last):
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 241, in chat_loop
+    response, previous_messages = await self.process_query(query, previous_messages=previous_messages)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 159, in process_query
+    response = await self.openai.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\.venv\Lib\site-packages\openai\resources\chat\completions\completions.py", line 2603, in create
+    return await self._post(
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\.venv\Lib\site-packages\openai\_base_client.py", line 1794, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\.venv\Lib\site-packages\openai\_base_client.py", line 1594, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.BadRequestError: Error code: 400 - {'error': {'message': 'Provider returned error', 'code': 400, 'metadata': {'raw': '{"detail":"Tools are not supported in streaming mode."}', 'provider_name': 'ModelRun'}}, 'user_id': 'user_3546Nl183YKooI9ZqK5td9hhCQS'}
+2025-11-06 12:52:36,124 - __main__ - ERROR - Error in chat loop
+Traceback (most recent call last):
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 231, in chat_loop
+    query = input("\nQuery: ").strip()
+            ^^^^^^^^^^^^^^^^^^
+EOFError
+2025-11-06 12:56:43,888 - __main__ - INFO - Initialized MCPClient with OpenAI as the LLM provider
+2025-11-06 12:56:46,173 - __main__ - INFO - Connected to MCP Servber. Available tools: ['readQuery', 'writeQuery']
+2025-11-06 12:56:59,774 - __main__ - INFO - Sending query to meta-llama/llama-3.3-70b-instruct:free...
+2025-11-06 12:57:04,334 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-06 12:57:04,334 - openai._base_client - INFO - Retrying request to /chat/completions in 0.452360 seconds
+2025-11-06 12:57:06,920 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-06 12:57:06,962 - openai._base_client - INFO - Retrying request to /chat/completions in 0.765355 seconds
+2025-11-06 12:57:10,242 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-06 12:57:10,248 - __main__ - ERROR - Error in chat loop
+Traceback (most recent call last):
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 243, in chat_loop
+    response, previous_messages = await self.process_query(query, previous_messages=previous_messages)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 159, in process_query
+    response = await self.openai.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\.venv\Lib\site-packages\openai\resources\chat\completions\completions.py", line 2603, in create
+    return await self._post(
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\.venv\Lib\site-packages\openai\_base_client.py", line 1794, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\.venv\Lib\site-packages\openai\_base_client.py", line 1594, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '50', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1762473600000'}, 'provider_name': None}}, 'user_id': 'user_3546Nl183YKooI9ZqK5td9hhCQS'}
+2025-11-06 12:57:46,745 - __main__ - ERROR - Error in chat loop
+Traceback (most recent call last):
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 233, in chat_loop
+    query = input("\nQuery: ").strip()
+            ^^^^^^^^^^^^^^^^^^
+EOFError
+2025-11-06 13:03:19,125 - __main__ - INFO - Initialized MCPClient with OpenAI as the LLM provider
+2025-11-06 13:03:21,762 - __main__ - INFO - Connected to MCP Servber. Available tools: ['readQuery', 'writeQuery']
+2025-11-06 13:03:40,079 - __main__ - INFO - Sending query to tngtech/deepseek-r1t2-chimera:free...
+2025-11-06 13:03:42,581 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 404 Not Found"
+2025-11-06 13:03:42,633 - __main__ - ERROR - Error in chat loop
+Traceback (most recent call last):
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 244, in chat_loop
+    response, previous_messages = await self.process_query(query, previous_messages=previous_messages)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 160, in process_query
+    response = await self.openai.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\.venv\Lib\site-packages\openai\resources\chat\completions\completions.py", line 2603, in create
+    return await self._post(
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\.venv\Lib\site-packages\openai\_base_client.py", line 1794, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\.venv\Lib\site-packages\openai\_base_client.py", line 1594, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.NotFoundError: Error code: 404 - {'error': {'message': 'No endpoints found that support tool use. To learn more about provider routing, visit: https://openrouter.ai/docs/provider-routing', 'code': 404}}
+2025-11-06 13:04:54,884 - __main__ - INFO - Sending query to tngtech/deepseek-r1t2-chimera:free...
+2025-11-06 13:04:55,572 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 404 Not Found"
+2025-11-06 13:04:55,579 - __main__ - ERROR - Error in chat loop
+Traceback (most recent call last):
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 244, in chat_loop
+    response, previous_messages = await self.process_query(query, previous_messages=previous_messages)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 160, in process_query
+    response = await self.openai.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\.venv\Lib\site-packages\openai\resources\chat\completions\completions.py", line 2603, in create
+    return await self._post(
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\.venv\Lib\site-packages\openai\_base_client.py", line 1794, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\.venv\Lib\site-packages\openai\_base_client.py", line 1594, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.NotFoundError: Error code: 404 - {'error': {'message': 'No endpoints found that support tool use. To learn more about provider routing, visit: https://openrouter.ai/docs/provider-routing', 'code': 404}}
+2025-11-06 13:06:00,944 - __main__ - INFO - Initialized MCPClient with OpenAI as the LLM provider
+2025-11-06 13:06:04,012 - __main__ - INFO - Connected to MCP Servber. Available tools: ['readQuery', 'writeQuery']
+2025-11-06 13:06:09,152 - __main__ - INFO - Sending query to deepseek/deepseek-r1-0528:free...
+2025-11-06 13:06:11,560 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 404 Not Found"
+2025-11-06 13:06:11,566 - __main__ - ERROR - Error in chat loop
+Traceback (most recent call last):
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 244, in chat_loop
+    response, previous_messages = await self.process_query(query, previous_messages=previous_messages)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 160, in process_query
+    response = await self.openai.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\.venv\Lib\site-packages\openai\resources\chat\completions\completions.py", line 2603, in create
+    return await self._post(
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\.venv\Lib\site-packages\openai\_base_client.py", line 1794, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\.venv\Lib\site-packages\openai\_base_client.py", line 1594, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.NotFoundError: Error code: 404 - {'error': {'message': 'No endpoints found that support tool use. To learn more about provider routing, visit: https://openrouter.ai/docs/provider-routing', 'code': 404}}
+2025-11-06 13:06:57,445 - __main__ - INFO - Initialized MCPClient with OpenAI as the LLM provider
+2025-11-06 13:07:00,776 - __main__ - INFO - Connected to MCP Servber. Available tools: ['readQuery', 'writeQuery']
+2025-11-06 13:07:05,036 - __main__ - INFO - Sending query to meta-llama/llama-3.3-70b-instruct:free...
+2025-11-06 13:07:08,916 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-06 13:07:08,922 - openai._base_client - INFO - Retrying request to /chat/completions in 0.408176 seconds
+2025-11-06 13:07:11,897 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-06 13:07:11,903 - openai._base_client - INFO - Retrying request to /chat/completions in 0.906023 seconds
+2025-11-06 13:07:15,401 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-06 13:07:15,405 - __main__ - ERROR - Error in chat loop
+Traceback (most recent call last):
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 244, in chat_loop
+    response, previous_messages = await self.process_query(query, previous_messages=previous_messages)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\client.py", line 160, in process_query
+    response = await self.openai.chat.completions.create(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\.venv\Lib\site-packages\openai\resources\chat\completions\completions.py", line 2603, in create
+    return await self._post(
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\.venv\Lib\site-packages\openai\_base_client.py", line 1794, in post
+    return await self.request(cast_to, opts, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\prsin\MCPTest\mcp-client-openai\.venv\Lib\site-packages\openai\_base_client.py", line 1594, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '50', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1762473600000'}, 'provider_name': None}}, 'user_id': 'user_3546Nl183YKooI9ZqK5td9hhCQS'}
